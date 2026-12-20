@@ -1,13 +1,13 @@
 # The Barber Edit - site preview
 
-Static site (HTML/CSS/JS), no build. The live "open now" indicator uses Sydney time.
+Static site (HTML/CSS/JS), no build. Sections: header, hero, services selector, about + gallery, team, plans, booking (summary + WhatsApp), reviews, FAQ, hours and address.
 
 ## Placeholders to resolve
-Address, prices, Sunday hours (marked in yellow), real photos, real reviews (with permission). Remove the demo banner for the final version.
+Everything marked in yellow: street address, prices, Sunday hours, barber names and photos, real reviews (with permission). Remove the preview banner for the final version.
 
 ## Photo credits (Unsplash License; illustrative, not the business's photos)
-- Arthur Humeau: https://unsplash.com/photos/Twd3yaqA2NM
-- Nathon Oski: https://unsplash.com/photos/fE42nRlBcG8
-- Michael DeMoya: https://unsplash.com/photos/Q82AM6BWBPM
+- Arthur Humeau: Twd3yaqA2NM
+- Nathon Oski: fE42nRlBcG8
+- Michael DeMoya: Q82AM6BWBPM
 
 License: https://unsplash.com/license
